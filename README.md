@@ -1,13 +1,15 @@
-[![Gowtham Gowda Nagaraju. Explore my banking infrastructure lab.](/banner.png)](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/)
+[![Walk With Gowtham. A 3D tour of my banking infrastructure projects.](/banner.png)](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/)
 
 <p align="center">
-  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/"><strong>Open the 3D lab</strong></a>　·　
-  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch">Watch the incident</a>　·　
+  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/"><strong>Walk With Gowtham</strong></a>　·　
+  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch">Guided tour</a>　·　
   <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate">Make the decisions</a>　·　
   <a href="https://www.linkedin.com/in/gowtham-gowdan22/">LinkedIn</a>
 </p>
 
 ## Would you release 51 units?
+
+You can [explore the labs independently](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects) or follow my animated guide through seven decisions. Turn on voice for browser narration, or read along at your own pace.
 
 Both books total **100**. One credits client A with **54**, the other with **48**. I built three connected projects to find out which number to trust, what happens when the network changes and how to recover a missing transfer without posting it twice.
 
