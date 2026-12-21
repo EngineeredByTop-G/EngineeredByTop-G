@@ -13,6 +13,14 @@ I’m **Gowtham Gowda Nagaraju**. I studied Computer Networking and Cybersecurit
 
 **[Take five calls with me →](https://engineeredbytop-g.github.io/on-call/)** Make a decision and see the outcome, or expand a question here on GitHub.
 
+<a href="https://engineeredbytop-g.github.io/veil/">
+  <img src="./work/veil-still.webp" width="100%" alt="VEIL · The Silent Feed. The last client reading is 72 rows while the venue confirms 13 shares.">
+</a>
+
+[**VEIL · Replay the incident →**](https://engineeredbytop-g.github.io/veil/) · [Source](https://github.com/EngineeredByTop-G/veil)
+
+In a synthetic bank exercise, one observation feed went quiet while trading continued. Make three decisions and inspect the receipts behind them.
+
 <a href="https://engineeredbytop-g.github.io/network/">
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/network-small-still.webp">
