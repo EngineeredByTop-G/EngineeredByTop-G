@@ -1,56 +1,98 @@
 <a href="https://engineeredbytop-g.github.io/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/walk-small-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./media/walk-still.webp">
-    <source media="(max-width: 940px)" srcset="./media/walk-small.webp">
-    <img src="./media/walk.webp" width="100%" alt="Walk with Gowtham. Open my live banking portfolio.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/gowtham-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/gowtham-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/gowtham-small.webp">
+    <img src="./work/gowtham-wide.webp" width="100%" alt="Gowtham Gowda Nagaraju. Networks, systems and software.">
   </picture>
 </a>
 
-<p align="center"><a href="https://engineeredbytop-g.github.io/"><strong>Live portfolio</strong></a> · <a href="https://engineeredbytop-g.github.io/#watch">Tour</a> · <a href="https://engineeredbytop-g.github.io/#investigate">Investigate</a></p>
+<p align="center"><a href="https://engineeredbytop-g.github.io/"><strong>Portfolio</strong></a> · <a href="https://github.com/EngineeredByTop-G?tab=repositories">Repositories</a> · <a href="https://www.linkedin.com/in/gowtham-gowdan22/">LinkedIn</a></p>
 
-**Would you release 51 units?** Both books add up to 100. One says the client has 48, the other says 54. I built three labs to trace a missing transfer and recover it without paying twice.
+I’m **Gowtham Gowda Nagaraju**. I build networks and software, then test what happens when something goes wrong. My work spans infrastructure, security and distributed systems.
 
-<a href="https://engineeredbytop-g.github.io/register/">
+I studied Computer Networking and Cybersecurity at London Metropolitan University. Pick a question below to try a browser experiment or inspect the source.
+
+<a href="https://engineeredbytop-g.github.io/network/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/register-small-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./media/register-still.webp">
-    <source media="(max-width: 940px)" srcset="./media/register-small.webp">
-    <img src="./media/register.webp" width="100%" alt="Register. Open the ledger reconciliation lab.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/network-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/network-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/network-small.webp">
+    <img src="./work/network-wide.webp" width="100%" alt="Network HQ. Which gateway takes over?">
   </picture>
 </a>
 
-[**Try Register**](https://engineeredbytop-g.github.io/register/) · [C# and SQLite source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/register)<br>
-Compare the balances at event 18. Repair the mirror, then see what changes after the transfer.
+[**Switch gateways**](https://engineeredbytop-g.github.io/network/) · [Source](https://github.com/EngineeredByTop-G/Enterprise-network-Financial-HQ) · Cisco Packet Tracer · HSRP · OSPF
 
-<a href="https://engineeredbytop-g.github.io/change-lab/">
+Take the active gateway offline. Trace the interruption and see how a simulated 450-user office gets its route back.
+
+<a href="https://engineeredbytop-g.github.io/banking/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/change-lab-small-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./media/change-lab-still.webp">
-    <source media="(max-width: 940px)" srcset="./media/change-lab-small.webp">
-    <img src="./media/change-lab.webp" width="100%" alt="Change Lab. Test a network failover.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/banking-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/banking-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/banking-small.webp">
+    <img src="./work/banking-wide.webp" width="100%" alt="Banking Lab. Would you release 51 units?">
   </picture>
 </a>
 
-[**Try Change Lab**](https://engineeredbytop-g.github.io/change-lab/) · [Routing source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/change-lab)<br>
-Withdraw the primary route. See why a healthy HTTP response can hide a stalled write.
+[**Investigate the transfer**](https://engineeredbytop-g.github.io/banking/) · [Source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab) · C# · Linux · C++20
 
-<a href="https://engineeredbytop-g.github.io/feed-recovery/">
+Two ledgers add up to 100 and disagree about one client. Trace a transfer through the register, routing layer and event feed.
+
+[Register](https://engineeredbytop-g.github.io/register/) · [Change Lab](https://engineeredbytop-g.github.io/change-lab/) · [Feed Recovery](https://engineeredbytop-g.github.io/feed-recovery/) · [Guided tour](https://engineeredbytop-g.github.io/banking/#watch)
+
+<a href="https://engineeredbytop-g.github.io/cipheraudit/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/feed-recovery-small-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./media/feed-recovery-still.webp">
-    <source media="(max-width: 940px)" srcset="./media/feed-recovery-small.webp">
-    <img src="./media/feed-recovery.webp" width="100%" alt="Feed Recovery. Replay missing events in order.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/cipheraudit-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/cipheraudit-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/cipheraudit-small.webp">
+    <img src="./work/cipheraudit-wide.webp" width="100%" alt="CipherAudit. Which renewal comes first?">
   </picture>
 </a>
 
-[**Try Feed Recovery**](https://engineeredbytop-g.github.io/feed-recovery/) · [C++ source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/feed-recovery)<br>
-Drop both copies of event 19, replay the gap and check that a late copy cannot post twice.
+[**Review the inventory**](https://engineeredbytop-g.github.io/cipheraudit/) · [Source](https://github.com/EngineeredByTop-G/CipherAudit) · Python · SQLite · ReportLab
 
-### What happened under burst loss?
+Move a review date through a fictional certificate inventory and see how much time each team has left to act.
 
-Across three trials, two feeds delivered **747 of 15,000** events in order. With replay, all **15,000** arrived in order. The first setup looked faster because its latency figures left out most of the work.
+<a href="https://engineeredbytop-g.github.io/darkpulse/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/darkpulse-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/darkpulse-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/darkpulse-small.webp">
+    <img src="./work/darkpulse-wide.webp" width="100%" alt="DarkPulse. How many alerts are new?">
+  </picture>
+</a>
 
-[Explore 108 trials](https://engineeredbytop-g.github.io/#evidence) · [Read the build report](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/blob/main/BUILD_STATUS.md)
+[**Sort the events**](https://engineeredbytop-g.github.io/darkpulse/) · [Source](https://github.com/EngineeredByTop-G/DarkPulse) · Python · Elasticsearch · Kibana
 
-These projects use synthetic data. You can [run all three locally](https://github.com/EngineeredByTop-G/bank-infrastructure-lab) or [connect with me on LinkedIn](https://www.linkedin.com/in/gowtham-gowdan22/).
+Follow a batch of synthetic events from different sources. Watch repeated reports collapse into one review queue.
+
+<a href="https://engineeredbytop-g.github.io/regulabot/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/regulabot-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/regulabot-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/regulabot-small.webp">
+    <img src="./work/regulabot-wide.webp" width="100%" alt="RegulaBot. What does the text support?">
+  </picture>
+</a>
+
+[**Compare the clauses**](https://engineeredbytop-g.github.io/regulabot/) · [Source](https://github.com/EngineeredByTop-G/RegulaBot) · Python · FAISS · Streamlit
+
+Compare a sample policy with three fictional clauses. Check which conclusions have evidence and which need a human reviewer.
+
+<a href="https://engineeredbytop-g.github.io/interface/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/interface-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./work/interface-wide-still.webp">
+    <source media="(max-width: 940px)" srcset="./work/interface-small.webp">
+    <img src="./work/interface-wide.webp" width="100%" alt="Interface Study. What changes at 390 pixels?">
+  </picture>
+</a>
+
+[**Resize the layout**](https://engineeredbytop-g.github.io/interface/) · [Source](https://github.com/EngineeredByTop-G/redteam) · HTML · CSS · Responsive design
+
+Resize a neutral layout through three CSS breakpoints. See exactly when the columns, spacing and controls change.
+
+---
+
+[Full collection](https://engineeredbytop-g.github.io/) · [About me](https://engineeredbytop-g.github.io/#about) · [Connect on LinkedIn](https://www.linkedin.com/in/gowtham-gowdan22/)
