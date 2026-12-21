@@ -1,28 +1,56 @@
-[![Walk With Gowtham. A 3D tour of my banking infrastructure projects.](/banner.png)](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/)
+<a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/walk-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./media/walk-still.webp">
+    <source media="(max-width: 940px)" srcset="./media/walk-small.webp">
+    <img src="./media/walk.webp" width="100%" alt="Walk with Gowtham. Open my live banking portfolio.">
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/"><strong>Walk With Gowtham</strong></a>　·　
-  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch">Guided tour</a>　·　
-  <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate">Make the decisions</a>　·　
-  <a href="https://www.linkedin.com/in/gowtham-gowdan22/">LinkedIn</a>
-</p>
+<p align="center"><a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/"><strong>Live portfolio</strong></a> · <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch">Tour</a> · <a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate">Investigate</a></p>
 
-## Would you release 51 units?
+**Would you release 51 units?** Both books add up to 100. One says the client has 48, the other says 54. I built three labs to trace a missing transfer and recover it without paying twice.
 
-You can [explore the labs independently](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects) or follow my animated guide through seven decisions. Turn on voice for browser narration, or read along at your own pace.
+<a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#register">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/register-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./media/register-still.webp">
+    <source media="(max-width: 940px)" srcset="./media/register-small.webp">
+    <img src="./media/register.webp" width="100%" alt="Register. Open the ledger reconciliation lab.">
+  </picture>
+</a>
 
-Both books total **100**. One credits client A with **54**, the other with **48**. I built three connected projects to find out which number to trust, what happens when the network changes and how to recover a missing transfer without posting it twice.
+[**Try Register**](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#register) · [C# and SQLite source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/register)<br>
+Compare the balances at event 18. Repair the mirror, then see what changes after the transfer.
 
-| Try the project | What you can test | Inspect the implementation |
-|---|---|---|
-| [**Register**](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#register) | Change the amount and compare all three clients at event 18. | [C# and SQLite](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/register) |
-| [**Change Lab**](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#change-lab) | Withdraw a route and see why HTTP success can hide a stalled commit. | [Linux, FRRouting and Terraform](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/change-lab) |
-| [**Feed Recovery**](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#feed-recovery) | Lose both copies of an event, replay the gap and suppress a late duplicate. | [C++20 and UDP](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/feed-recovery) |
+<a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#change-lab">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/change-lab-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./media/change-lab-still.webp">
+    <source media="(max-width: 940px)" srcset="./media/change-lab-small.webp">
+    <img src="./media/change-lab.webp" width="100%" alt="Change Lab. Test a network failover.">
+  </picture>
+</a>
 
-### Why I check delivery before latency
+[**Try Change Lab**](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#change-lab) · [Routing source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/change-lab)<br>
+Withdraw the primary route. See why a healthy HTTP response can hide a stalled write.
 
-In three burst-loss trials, two feeds released just **747 of 15,000** events in order. Adding replay released **all 15,000**. The second configuration had a higher p99. The first measured only the small fraction that made it through.
+<a href="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#feed-recovery">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./media/feed-recovery-small-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./media/feed-recovery-still.webp">
+    <source media="(max-width: 940px)" srcset="./media/feed-recovery-small.webp">
+    <img src="./media/feed-recovery.webp" width="100%" alt="Feed Recovery. Replay missing events in order.">
+  </picture>
+</a>
 
-[Explore all 108 trials](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence) · [Read the 53 release checks](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/blob/main/BUILD_STATUS.md) · [Run the source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab)
+[**Try Feed Recovery**](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#feed-recovery) · [C++ source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/tree/main/feed-recovery)<br>
+Drop both copies of event 19, replay the gap and check that a late copy cannot post twice.
 
-<sub>Independent project with synthetic data. The browser models the decisions. The repository contains the native programs, raw traces and reproducible checks.</sub>
+### What happened under burst loss?
+
+Across three trials, two feeds delivered **747 of 15,000** events in order. With replay, all **15,000** arrived in order. The first setup looked faster because its latency figures left out most of the work.
+
+[Explore 108 trials](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence) · [Read the build report](https://github.com/EngineeredByTop-G/bank-infrastructure-lab/blob/main/BUILD_STATUS.md)
+
+These projects use synthetic data. You can [run all three locally](https://github.com/EngineeredByTop-G/bank-infrastructure-lab) or [connect with me on LinkedIn](https://www.linkedin.com/in/gowtham-gowdan22/).
