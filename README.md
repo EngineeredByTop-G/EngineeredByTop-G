@@ -80,19 +80,6 @@ Follow a batch of synthetic events from different sources. Watch repeated report
 
 Compare a sample policy with three fictional clauses. Check which conclusions have evidence and which need a human reviewer.
 
-<a href="https://engineeredbytop-g.github.io/interface/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 940px)" srcset="./work/interface-small-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./work/interface-wide-still.webp">
-    <source media="(max-width: 940px)" srcset="./work/interface-small.webp">
-    <img src="./work/interface-wide.webp" width="100%" alt="Interface Study. What changes at 390 pixels?">
-  </picture>
-</a>
-
-[**Resize the layout**](https://engineeredbytop-g.github.io/interface/) · [Source](https://github.com/EngineeredByTop-G/redteam) · HTML · CSS · Responsive design
-
-Resize a neutral layout through three CSS breakpoints. See exactly when the columns, spacing and controls change.
-
 ---
 
 [Full collection](https://engineeredbytop-g.github.io/) · [About me](https://engineeredbytop-g.github.io/#about) · [Connect on LinkedIn](https://www.linkedin.com/in/gowtham-gowdan22/)
