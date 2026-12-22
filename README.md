@@ -14,12 +14,15 @@ I’m **Gowtham Gowda Nagaraju**. I studied Computer Networking and Cybersecurit
 **[Take five calls with me →](https://engineeredbytop-g.github.io/on-call/)** Make a decision and see the outcome, or expand a question here on GitHub.
 
 <a href="https://engineeredbytop-g.github.io/veil/">
-  <img src="./work/veil-still.webp" width="100%" alt="VEIL · The Silent Feed. The last client reading is 72 rows while the venue confirms 13 shares.">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="./work/veil-preview.webp">
+    <img src="./work/veil-still.webp" width="100%" alt="VEIL · The Silent Feed. The last client reading is 72 rows while the venue confirms 13 shares.">
+  </picture>
 </a>
 
-[**VEIL · Replay the incident →**](https://engineeredbytop-g.github.io/veil/) · [Source](https://github.com/EngineeredByTop-G/veil)
+[**VEIL · Replay the incident →**](https://engineeredbytop-g.github.io/veil/) · [Shift dashboard](https://engineeredbytop-g.github.io/veil/#dashboard/2/33) · [Source](https://github.com/EngineeredByTop-G/veil)
 
-In a synthetic bank exercise, one observation feed went quiet while trading continued. Make three decisions and inspect the receipts behind them.
+A client feed went quiet for 11.321 seconds. Trading continued. What could the desk still confirm? Make three decisions in the synthetic replay, then check the 81 events and 38 receipts.
 
 <a href="https://engineeredbytop-g.github.io/network/">
   <picture>
